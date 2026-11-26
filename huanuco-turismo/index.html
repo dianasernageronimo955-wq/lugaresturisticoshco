@@ -1,0 +1,1119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huánuco Explora | Lugares turísticos de Huánuco, Perú</title>
+    <meta name="description" data-es-content="Descubre los lugares turísticos de Huánuco: Kotosh, Huánuco Pampa, Tingo María y la Bella Durmiente. Cultura, naturaleza y aventura en el Perú."
+          data-en-content="Discover the tourist attractions of Huánuco: Kotosh, Huánuco Pampa, Tingo María and the Sleeping Beauty mountain. Culture, nature and adventure in Peru."
+          content="Descubre los lugares turísticos de Huánuco: Kotosh, Huánuco Pampa, Tingo María y la Bella Durmiente.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>document.documentElement.classList.add('js');</script>
+    <style>
+        :root {
+            --green-950: #07231d;
+            --green-900: #0b2f27;
+            --green-800: #104336;
+            --green-700: #17624c;
+            --green-600: #218465;
+            --gold: #e0ac55;
+            --gold-soft: #f2d9a4;
+            --cream: #faf6ef;
+            --white: #ffffff;
+            --ink: #15251f;
+            --ink-soft: #5d6b64;
+            --line: rgba(16, 67, 54, .13);
+            --shadow-sm: 0 8px 24px rgba(7, 35, 29, .08);
+            --shadow-lg: 0 24px 60px rgba(7, 35, 29, .16);
+            --serif: 'Fraunces', Georgia, 'Times New Roman', serif;
+            --sans: 'Manrope', 'Segoe UI', Arial, sans-serif;
+            --radius: 18px;
+            --header-h: 82px;
+        }
+
+        *, *::before, *::after { box-sizing: border-box; }
+        html { scroll-behavior: smooth; scroll-padding-top: var(--header-h); }
+        body {
+            margin: 0;
+            font-family: var(--sans);
+            font-size: 16px;
+            line-height: 1.7;
+            color: var(--ink);
+            background:
+                radial-gradient(900px 520px at 88% 2%, rgba(224, 172, 85, .12), transparent 62%),
+                radial-gradient(820px 620px at 4% 38%, rgba(33, 132, 101, .10), transparent 60%),
+                radial-gradient(760px 520px at 92% 78%, rgba(33, 132, 101, .07), transparent 62%),
+                linear-gradient(180deg, #fbf8f1 0%, #eff6f0 48%, #faf4ea 100%);
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+        img { display: block; max-width: 100%; }
+        a { color: inherit; text-decoration: none; }
+        button, input, textarea { font: inherit; }
+        button { cursor: pointer; }
+        h1, h2, h3, h4 { font-family: var(--serif); font-weight: 500; line-height: 1.12; margin: 0; }
+        p { margin: 0; }
+        :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+        [hidden] { display: none !important; }
+
+        .container { width: min(1180px, 91%); margin-inline: auto; }
+        .section { padding: clamp(76px, 10vw, 132px) 0; }
+        .section-alt {
+            background: linear-gradient(180deg, rgba(255, 255, 255, .82), rgba(244, 249, 244, .92));
+        }
+        .eyebrow {
+            display: inline-flex; align-items: center; gap: 10px;
+            font-size: .74rem; font-weight: 800; letter-spacing: .24em; text-transform: uppercase;
+            color: var(--green-600); margin-bottom: 18px;
+        }
+        .eyebrow::before { content: ''; width: 26px; height: 1px; background: currentColor; }
+        .section-head { max-width: 730px; margin: 0 auto 54px; text-align: center; }
+        .section-head h2 { font-size: clamp(2.2rem, 4.6vw, 3.5rem); color: var(--green-950); }
+        .section-head h2 em { color: var(--green-600); font-style: italic; }
+        .section-head p { margin-top: 20px; color: var(--ink-soft); font-size: 1.02rem; }
+        .divider { width: 58px; height: 2px; background: var(--gold); margin: 24px auto 0; border-radius: 2px; }
+
+        .btn {
+            display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+            min-height: 52px; padding: 0 26px; border-radius: 999px;
+            font-size: .83rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase;
+            border: 1px solid transparent; transition: transform .25s ease, background .25s ease, color .25s ease, border-color .25s ease, box-shadow .25s ease;
+        }
+        .btn:hover { transform: translateY(-3px); }
+        .btn svg { width: 16px; height: 16px; }
+        .btn-gold { background: var(--gold); color: var(--green-950); box-shadow: 0 12px 30px rgba(224, 172, 85, .3); }
+        .btn-gold:hover { background: var(--gold-soft); box-shadow: 0 16px 36px rgba(224, 172, 85, .42); }
+        .btn-ghost { border-color: rgba(255,255,255,.45); color: var(--white); }
+        .btn-ghost:hover { background: rgba(255,255,255,.12); border-color: var(--white); }
+        .btn-outline { border-color: var(--green-700); color: var(--green-800); }
+        .btn-outline:hover { background: var(--green-800); color: var(--white); }
+
+        /* ---------- Barra superior y cabecera ---------- */
+        .topbar {
+            background: var(--green-950); color: rgba(255,255,255,.78);
+            font-size: .76rem; letter-spacing: .04em; padding: 9px 0;
+        }
+        .topbar .container { display: flex; align-items: center; justify-content: center; gap: 10px; text-align: center; }
+        .topbar .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--gold); flex: none; }
+
+        .site-header {
+            position: sticky; top: 0; z-index: 100; height: var(--header-h);
+            background: rgba(250, 246, 239, .92); backdrop-filter: blur(16px);
+            border-bottom: 1px solid transparent;
+            transition: box-shadow .3s ease, border-color .3s ease, height .3s ease;
+        }
+        .site-header.scrolled { box-shadow: var(--shadow-sm); border-bottom-color: var(--line); height: 70px; }
+        .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; height: 100%; }
+        .logo { display: flex; align-items: center; gap: 12px; flex: none; }
+        .logo-mark {
+            width: 44px; height: 44px; border-radius: 13px; flex: none;
+            display: grid; place-items: center;
+            background: linear-gradient(145deg, var(--green-700), var(--green-950));
+            box-shadow: 0 8px 18px rgba(11, 47, 39, .22);
+        }
+        .logo-mark svg { width: 25px; height: 25px; }
+        .logo-text { display: flex; flex-direction: column; line-height: 1.1; }
+        .logo-text strong { font-family: var(--serif); font-size: 1.27rem; font-weight: 600; color: var(--green-950); }
+        .logo-text small { font-size: .58rem; font-weight: 800; letter-spacing: .28em; color: var(--green-600); margin-top: 4px; }
+
+        .nav ul { list-style: none; display: flex; align-items: center; gap: clamp(12px, 1.8vw, 26px); margin: 0; padding: 0; }
+        .nav a {
+            position: relative; display: inline-block; padding: 8px 0;
+            font-size: .83rem; font-weight: 700; color: #33483f;
+            transition: color .2s ease;
+        }
+        .nav a::after {
+            content: ''; position: absolute; left: 0; bottom: 2px; width: 0; height: 2px;
+            background: var(--gold); border-radius: 2px; transition: width .25s ease;
+        }
+        .nav a:hover, .nav a.active { color: var(--green-700); }
+        .nav a:hover::after, .nav a.active::after { width: 100%; }
+
+        .header-actions { display: flex; align-items: center; gap: 12px; flex: none; }
+        .lang-switch {
+            display: flex; padding: 3px; gap: 2px; border-radius: 999px;
+            background: rgba(11, 47, 39, .08); border: 1px solid var(--line);
+        }
+        .lang-btn {
+            min-width: 42px; padding: 6px 10px; border: 0; border-radius: 999px;
+            background: transparent; color: var(--ink-soft);
+            font-size: .74rem; font-weight: 800; letter-spacing: .08em;
+            transition: background .2s ease, color .2s ease, box-shadow .2s ease;
+        }
+        .lang-btn:hover { color: var(--green-800); }
+        .lang-btn.active { background: var(--green-800); color: var(--white); box-shadow: 0 4px 10px rgba(11,47,39,.22); }
+        .menu-toggle {
+            display: none; width: 44px; height: 44px; border-radius: 12px;
+            border: 1px solid var(--line); background: var(--white);
+            align-items: center; justify-content: center; flex-direction: column; gap: 5px;
+        }
+        .menu-toggle span { width: 20px; height: 2px; background: var(--green-950); border-radius: 2px; transition: transform .25s ease, opacity .25s ease; }
+        .menu-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+        .menu-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+        .menu-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+        /* ---------- Hero ---------- */
+        .hero {
+            position: relative; min-height: calc(100vh - var(--header-h) - 36px);
+            display: flex; align-items: center; overflow: hidden;
+            background: var(--green-950); color: var(--white);
+        }
+        .hero-bg {
+            position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+            object-position: center 45%;
+        }
+        .hero::after {
+            content: ''; position: absolute; inset: 0;
+            background: linear-gradient(90deg, rgba(5,28,23,.94) 0%, rgba(5,28,23,.78) 45%, rgba(5,28,23,.35) 100%),
+                        linear-gradient(0deg, rgba(5,28,23,.85), transparent 55%);
+        }
+        .hero-content { position: relative; z-index: 2; padding: clamp(80px, 12vw, 150px) 0 60px; max-width: 760px; }
+        .hero .eyebrow { color: var(--gold-soft); font-size: .78rem; }
+        .hero .eyebrow::before { background: var(--gold); width: 34px; }
+        .hero h1 { font-size: clamp(3rem, 7.2vw, 6rem); letter-spacing: -.03em; margin-bottom: 26px; }
+        .hero h1 em { color: var(--gold); font-style: italic; }
+        .hero h1 .line-two { display: block; font-size: .52em; font-weight: 400; letter-spacing: -.01em; margin-top: 12px; color: rgba(255,255,255,.9); }
+        .hero p { font-size: clamp(1rem, 1.5vw, 1.17rem); max-width: 620px; color: rgba(255,255,255,.82); }
+        .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 38px; }
+        .hero-stats {
+            position: relative; z-index: 2;
+            display: flex; flex-wrap: wrap; gap: 0;
+            border-top: 1px solid rgba(255,255,255,.16);
+            margin-top: clamp(50px, 8vw, 90px);
+        }
+        .hero-stat { padding: 24px 42px 8px 0; margin-right: 42px; border-right: 1px solid rgba(255,255,255,.16); }
+        .hero-stat:last-child { border-right: 0; margin-right: 0; }
+        .hero-stat strong { display: block; font-family: var(--serif); font-size: 2.1rem; line-height: 1; color: var(--gold); }
+        .hero-stat span { display: block; font-size: .78rem; font-weight: 600; letter-spacing: .06em; color: rgba(255,255,255,.72); margin-top: 8px; text-transform: uppercase; }
+        .scroll-hint {
+            position: absolute; z-index: 2; right: 4%; bottom: 36px;
+            display: flex; align-items: center; gap: 12px;
+            font-size: .7rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase;
+            color: rgba(255,255,255,.65); writing-mode: vertical-rl;
+        }
+        .scroll-hint::after { content: ''; width: 1px; height: 54px; background: linear-gradient(var(--gold), transparent); }
+
+        /* ---------- Nosotros ---------- */
+        .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(40px, 7vw, 90px); align-items: center; }
+        .about-copy h2 { font-size: clamp(2.2rem, 4.4vw, 3.4rem); color: var(--green-950); }
+        .about-copy h2 em { color: var(--green-600); font-style: italic; }
+        .about-copy > p { color: var(--ink-soft); margin-top: 22px; }
+        .about-copy > p + p { margin-top: 14px; }
+        .about-list { list-style: none; margin: 30px 0 34px; padding: 0; display: grid; gap: 13px; }
+        .about-list li { display: flex; align-items: flex-start; gap: 12px; font-weight: 600; font-size: .94rem; }
+        .about-list .check {
+            flex: none; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center;
+            background: rgba(33,132,101,.12); color: var(--green-600);
+        }
+        .about-list svg { width: 13px; height: 13px; }
+        .about-media { position: relative; }
+        .about-main {
+            width: 100%; aspect-ratio: 4/4.4; object-fit: cover; border-radius: 26px;
+            box-shadow: var(--shadow-lg);
+        }
+        .about-small {
+            position: absolute; right: -5%; bottom: -6%; width: 45%; aspect-ratio: 1.2;
+            object-fit: cover; border-radius: 20px; border: 6px solid var(--cream);
+            box-shadow: var(--shadow-lg);
+        }
+        .about-badge {
+            position: absolute; left: -4%; top: 8%;
+            background: var(--white); border-radius: 14px; padding: 14px 18px;
+            box-shadow: var(--shadow-lg); display: flex; align-items: center; gap: 12px;
+        }
+        .about-badge svg { width: 30px; height: 30px; color: var(--gold); }
+        .about-badge span { display: block; font-size: .72rem; line-height: 1.35; font-weight: 700; color: var(--green-950); }
+
+        /* ---------- Servicios ---------- */
+        .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; }
+        .service-card {
+            position: relative; padding: 34px 30px 32px; border-radius: var(--radius);
+            background: var(--cream); border: 1px solid var(--line);
+            transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+            overflow: hidden;
+        }
+        .service-card::before {
+            content: ''; position: absolute; left: 0; top: 0; height: 3px; width: 0;
+            background: linear-gradient(90deg, var(--green-600), var(--gold)); transition: width .35s ease;
+        }
+        .service-card:hover { transform: translateY(-7px); box-shadow: var(--shadow-lg); border-color: transparent; }
+        .service-card:hover::before { width: 100%; }
+        .service-icon {
+            width: 56px; height: 56px; border-radius: 16px; display: grid; place-items: center;
+            background: var(--white); color: var(--green-700); box-shadow: var(--shadow-sm); margin-bottom: 22px;
+        }
+        .service-icon svg { width: 26px; height: 26px; }
+        .service-card h3 { font-size: 1.35rem; color: var(--green-950); margin-bottom: 12px; }
+        .service-card p { color: var(--ink-soft); font-size: .93rem; }
+        .service-num { position: absolute; right: 22px; top: 18px; font-family: var(--serif); font-size: 2.6rem; color: rgba(11,47,39,.06); line-height: 1; }
+
+        /* ---------- Proyectos ---------- */
+        .project-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 24px; }
+        .project-card {
+            background: var(--white); border-radius: 22px; overflow: hidden;
+            border: 1px solid var(--line); box-shadow: var(--shadow-sm);
+            transition: transform .3s ease, box-shadow .3s ease;
+        }
+        .project-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
+        .project-media { position: relative; height: 220px; overflow: hidden; }
+        .project-media img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
+        .project-card:hover .project-media img { transform: scale(1.07); }
+        .project-tag {
+            position: absolute; left: 16px; top: 16px; padding: 6px 13px; border-radius: 999px;
+            background: rgba(250,246,239,.94); color: var(--green-800);
+            font-size: .68rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase;
+        }
+        .project-body { padding: 26px 26px 28px; }
+        .project-body h3 { font-size: 1.45rem; color: var(--green-950); margin-bottom: 10px; }
+        .project-body p { color: var(--ink-soft); font-size: .92rem; min-height: 78px; }
+        .project-link {
+            display: inline-flex; align-items: center; gap: 8px; margin-top: 18px;
+            color: var(--green-700); font-size: .8rem; font-weight: 800; text-transform: uppercase; letter-spacing: .07em;
+        }
+        .project-link svg { width: 15px; height: 15px; transition: transform .25s ease; }
+        .project-link:hover svg { transform: translateX(5px); }
+
+        /* ---------- Galería ---------- */
+        .filters { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: -10px 0 36px; }
+        .filter-btn {
+            padding: 9px 20px; border-radius: 999px; border: 1px solid var(--line);
+            background: var(--cream); color: var(--ink-soft);
+            font-size: .78rem; font-weight: 800; letter-spacing: .05em; text-transform: uppercase;
+            transition: all .2s ease;
+        }
+        .filter-btn:hover { border-color: var(--green-600); color: var(--green-700); }
+        .filter-btn.active { background: var(--green-800); border-color: var(--green-800); color: var(--white); }
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; }
+        .gallery-item {
+            position: relative; margin: 0; border-radius: 16px; overflow: hidden; cursor: pointer;
+            aspect-ratio: 1/1.08; background: var(--green-950);
+        }
+        .gallery-item:nth-child(3n+1) { aspect-ratio: 1/1.25; }
+        .gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease, filter .4s ease; }
+        .gallery-item:hover img { transform: scale(1.08); filter: brightness(.72); }
+        .gallery-item figcaption {
+            position: absolute; inset: auto 0 0 0; padding: 38px 18px 18px;
+            background: linear-gradient(transparent, rgba(5,28,23,.9));
+            color: var(--white); transform: translateY(12px); opacity: 0;
+            transition: transform .3s ease, opacity .3s ease;
+        }
+        .gallery-item:hover figcaption, .gallery-item:focus-within figcaption { transform: none; opacity: 1; }
+        .gallery-item figcaption .g-title { display: block; font-family: var(--serif); font-size: 1.08rem; }
+        .gallery-item figcaption .g-cat { display: block; font-size: .66rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: var(--gold-soft); margin-top: 4px; }
+        .gallery-item::after {
+            content: '+'; position: absolute; right: 16px; top: 14px; width: 32px; height: 32px;
+            border-radius: 50%; background: rgba(255,255,255,.9); color: var(--green-950);
+            display: grid; place-items: center; font-size: 1.2rem; line-height: 1;
+            opacity: 0; transform: scale(.7); transition: all .3s ease;
+        }
+        .gallery-item:hover::after { opacity: 1; transform: scale(1); }
+
+        /* ---------- Lightbox ---------- */
+        .lightbox {
+            position: fixed; inset: 0; z-index: 300; display: flex; align-items: center; justify-content: center;
+            background: rgba(4, 18, 15, .94); padding: 24px; backdrop-filter: blur(6px);
+        }
+        .lightbox-inner { display: flex; align-items: center; gap: 18px; width: min(1150px, 100%); }
+        .lb-figure { margin: 0; flex: 1; text-align: center; }
+        .lb-figure img { max-height: 78vh; width: auto; max-width: 100%; margin: 0 auto; border-radius: 10px; box-shadow: 0 20px 70px rgba(0,0,0,.5); }
+        .lb-figure figcaption { margin-top: 14px; color: rgba(255,255,255,.9); font-size: .95rem; display: flex; justify-content: space-between; gap: 20px; }
+        .lb-counter { color: var(--gold); font-weight: 700; white-space: nowrap; }
+        .lb-nav, .lb-close {
+            flex: none; border: 1px solid rgba(255,255,255,.25); background: rgba(255,255,255,.08);
+            color: var(--white); border-radius: 50%; display: grid; place-items: center;
+            transition: background .2s ease, transform .2s ease;
+        }
+        .lb-nav { width: 48px; height: 48px; font-size: 1.9rem; line-height: 1; padding-bottom: 4px; }
+        .lb-close { position: absolute; right: 26px; top: 22px; width: 42px; height: 42px; font-size: 1.6rem; line-height: 1; }
+        .lb-nav:hover, .lb-close:hover { background: rgba(255,255,255,.2); transform: scale(1.05); }
+
+        /* ---------- Contacto ---------- */
+        .contact { background: var(--green-950); color: var(--white); position: relative; overflow: hidden; }
+        .contact::before {
+            content: ''; position: absolute; width: 520px; height: 520px; right: -180px; top: -220px;
+            border-radius: 50%; background: radial-gradient(circle, rgba(33,132,101,.35), transparent 68%);
+        }
+        .contact .eyebrow { color: var(--gold-soft); }
+        .contact .section-head h2 { color: var(--white); }
+        .contact .section-head h2 em { color: var(--gold); }
+        .contact .section-head p { color: rgba(255,255,255,.68); }
+        .contact-grid { position: relative; display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(40px, 6vw, 80px); }
+        .contact-info { display: grid; gap: 16px; align-content: start; }
+        .info-card {
+            display: flex; gap: 16px; align-items: flex-start; padding: 20px;
+            background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.1); border-radius: 16px;
+        }
+        .info-icon { flex: none; width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: rgba(224,172,85,.14); color: var(--gold); }
+        .info-icon svg { width: 21px; height: 21px; }
+        .info-card small { display: block; font-size: .68rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: var(--gold-soft); margin-bottom: 4px; }
+        .info-card p, .info-card a { font-size: .95rem; color: rgba(255,255,255,.9); }
+        .info-card a:hover { color: var(--gold); }
+        .contact-form-wrap { background: var(--white); border-radius: 24px; padding: clamp(28px, 4vw, 44px); box-shadow: 0 30px 70px rgba(0,0,0,.25); }
+        .contact-form-wrap h3 { color: var(--green-950); font-size: 1.8rem; margin-bottom: 6px; }
+        .contact-form-wrap > p { color: var(--ink-soft); font-size: .92rem; margin-bottom: 26px; }
+        .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+        .field { margin-bottom: 18px; }
+        .field label { display: block; font-size: .78rem; font-weight: 800; color: var(--green-950); margin-bottom: 8px; }
+        .field input, .field textarea {
+            width: 100%; padding: 13px 16px; border-radius: 12px;
+            border: 1px solid var(--line); background: var(--cream); color: var(--ink);
+            font-size: .94rem; transition: border-color .2s ease, box-shadow .2s ease; resize: vertical;
+        }
+        .field textarea { min-height: 128px; }
+        .field input:focus, .field textarea:focus { outline: none; border-color: var(--green-600); box-shadow: 0 0 0 4px rgba(33,132,101,.12); }
+        .form-status { margin-top: 16px; font-size: .9rem; color: var(--green-700); font-weight: 700; }
+        .form-status a { text-decoration: underline; color: var(--green-800); }
+        .form-status:empty { display: none; }
+
+        /* ---------- Pie de página ---------- */
+        .site-footer { background: #051913; color: rgba(255,255,255,.62); padding: 66px 0 24px; }
+        .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 44px; padding-bottom: 46px; border-bottom: 1px solid rgba(255,255,255,.09); }
+        .footer-brand .logo-mark { background: rgba(255,255,255,.08); }
+        .footer-brand .logo-text strong { color: var(--white); }
+        .footer-brand .logo-text small { color: var(--gold); }
+        .footer-brand p { margin-top: 18px; max-width: 320px; font-size: .9rem; }
+        .footer-col h4 { font-family: var(--sans); font-size: .75rem; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; color: var(--gold); margin-bottom: 18px; }
+        .footer-col ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+        .footer-col a { font-size: .9rem; }
+        .footer-col a:hover { color: var(--gold); }
+        .footer-bottom { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; padding-top: 22px; font-size: .8rem; }
+        .footer-bottom a { color: var(--gold-soft); }
+
+        .to-top {
+            position: fixed; right: 22px; bottom: 24px; z-index: 90;
+            width: 46px; height: 46px; border-radius: 50%; border: 0;
+            background: var(--green-800); color: var(--white); font-size: 1.3rem;
+            box-shadow: var(--shadow-lg); opacity: 0; visibility: hidden; transform: translateY(12px);
+            transition: all .25s ease;
+        }
+        .to-top.show { opacity: 1; visibility: visible; transform: none; }
+        .to-top:hover { background: var(--green-600); }
+
+        /* ---------- Animaciones ---------- */
+        .js .reveal { opacity: 0; transform: translateY(28px); transition: opacity .75s ease, transform .75s ease; }
+        .js .reveal.is-visible { opacity: 1; transform: none; }
+        .js .reveal-delay-1 { transition-delay: .09s; }
+        .js .reveal-delay-2 { transition-delay: .18s; }
+        .js .reveal-delay-3 { transition-delay: .27s; }
+
+        /* ---------- Responsive ---------- */
+        @media (max-width: 1050px) {
+            .nav ul { gap: 12px; }
+            .nav a { font-size: .76rem; }
+            .hero-stat { padding-right: 26px; margin-right: 26px; }
+            .about-small { right: -2%; }
+        }
+        @media (max-width: 900px) {
+            :root { --header-h: 72px; }
+            .menu-toggle { display: flex; }
+            .nav {
+                position: absolute; left: 0; right: 0; top: 100%;
+                background: var(--white); border-bottom: 1px solid var(--line);
+                box-shadow: var(--shadow-lg); padding: 14px 5% 22px;
+                opacity: 0; visibility: hidden; transform: translateY(-8px);
+                transition: opacity .25s ease, transform .25s ease, visibility .25s ease;
+            }
+            .nav.open { opacity: 1; visibility: visible; transform: none; }
+            .nav ul { flex-direction: column; align-items: stretch; gap: 4px; }
+            .nav a { display: block; padding: 11px 4px; font-size: .9rem; border-bottom: 1px solid var(--line); }
+            .nav a::after { display: none; }
+            .hero { min-height: 82vh; }
+            .scroll-hint { display: none; }
+            .about-grid, .contact-grid { grid-template-columns: 1fr; }
+            .about-media { max-width: 620px; margin-inline: auto; width: 100%; }
+            .about-main { aspect-ratio: 1.25; }
+            .contact-info { grid-template-columns: 1fr 1fr; }
+        }
+        @media (max-width: 620px) {
+            .topbar { font-size: .68rem; }
+            .logo-text strong { font-size: 1.1rem; }
+            .logo-mark { width: 38px; height: 38px; }
+            .lang-btn { min-width: 36px; padding: 5px 8px; }
+            .hero-stat { padding: 18px 18px 4px 0; margin-right: 18px; }
+            .hero-stat strong { font-size: 1.7rem; }
+            .hero-stat span { font-size: .65rem; }
+            .hero-actions .btn { width: 100%; }
+            .about-badge { left: 2%; top: -4%; }
+            .about-small { width: 42%; bottom: -4%; }
+            .form-row, .contact-info { grid-template-columns: 1fr; }
+            .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+            .lightbox-inner { gap: 8px; }
+            .lb-nav { width: 38px; height: 38px; font-size: 1.5rem; }
+            .lb-figure figcaption { font-size: .82rem; }
+            .gallery-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+            .js .reveal { opacity: 1; transform: none; }
+        }
+    </style>
+</head>
+<body>
+<a class="skip-link" href="#inicio" data-es="Saltar al contenido" data-en="Skip to content">Saltar al contenido</a>
+
+<div class="topbar">
+    <div class="container">
+        <span class="dot" aria-hidden="true"></span>
+        <span data-es="El corazón del Perú: Andes, selva e historia en un solo destino"
+              data-en="The heart of Peru: Andes, jungle and history in one destination">El corazón del Perú: Andes, selva e historia en un solo destino</span>
+    </div>
+</div>
+
+<header class="site-header" id="header">
+    <div class="container header-inner">
+        <a class="logo" href="#inicio" aria-label="Huánuco Explora - Inicio">
+            <span class="logo-mark" aria-hidden="true">
+                <svg viewBox="0 0 32 32" fill="none"><path d="M2 24 11 9l6 10 3.5-5L30 24H2Z" fill="#e0ac55"/><path d="M2 27h28" stroke="#fff" stroke-width="2" stroke-linecap="round"/><circle cx="24" cy="7" r="3" fill="#f2d9a4"/></svg>
+            </span>
+            <span class="logo-text">
+                <strong>Huánuco</strong>
+                <small data-es="EXPLORA PERÚ" data-en="EXPLORE PERU">EXPLORA PERÚ</small>
+            </span>
+        </a>
+
+        <nav class="nav" id="nav" data-es-aria="Menú principal" data-en-aria="Main menu" aria-label="Menú principal">
+            <ul>
+                <li><a href="#inicio" class="active" data-es="Inicio" data-en="Home">Inicio</a></li>
+                <li><a href="#nosotros" data-es="Nosotros" data-en="About Us">Nosotros</a></li>
+                <li><a href="#servicios" data-es="Servicios" data-en="Services">Servicios</a></li>
+                <li><a href="#proyectos" data-es="Proyectos" data-en="Projects">Proyectos</a></li>
+                <li><a href="#galeria" data-es="Galerías de fotos" data-en="Photo Gallery">Galerías de fotos</a></li>
+                <li><a href="#contacto" data-es="Contáctanos" data-en="Contact Us">Contáctanos</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <div class="lang-switch" role="group" data-es-aria="Seleccionar idioma" data-en-aria="Select language" aria-label="Seleccionar idioma">
+                <button type="button" class="lang-btn active" data-lang="es" aria-pressed="true">ES</button>
+                <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+            </div>
+            <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="nav"
+                    data-es-aria="Abrir menú" data-en-aria="Open menu" aria-label="Abrir menú">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </div>
+</header>
+
+<main>
+    <!-- ================= INICIO ================= -->
+    <section id="inicio" class="hero">
+        <img class="hero-bg" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Bella_Durmiente_TM-Peru-1.jpg/1920px-Bella_Durmiente_TM-Peru-1.jpg?utm_source=es.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail"
+             alt="La Bella Durmiente de Tingo María, Huánuco" data-es-alt="La Bella Durmiente de Tingo María, Huánuco" data-en-alt="The Sleeping Beauty mountain in Tingo María, Huánuco"
+             data-fallback="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1600&amp;q=80&amp;auto=format&amp;fit=crop">
+        <div class="container hero-content">
+            <span class="eyebrow" data-es="PERÚ · SELVA CENTRAL Y ANDES" data-en="PERU · CENTRAL JUNGLE AND ANDES">PERÚ · SELVA CENTRAL Y ANDES</span>
+            <h1>
+                <span data-es="Descubre" data-en="Discover">Descubre</span> <em>Huánuco</em>
+                <span class="line-two" data-es="donde la historia respira" data-en="where history comes alive">donde la historia respira</span>
+            </h1>
+            <p data-es="Entre templos milenarios, bosques de niebla y la mítica Bella Durmiente, Huánuco guarda algunos de los paisajes más auténticos del Perú."
+               data-en="Among thousand-year-old temples, cloud forests and the legendary Sleeping Beauty mountain, Huánuco holds some of Peru's most authentic landscapes.">
+                Entre templos milenarios, bosques de niebla y la mítica Bella Durmiente, Huánuco guarda algunos de los paisajes más auténticos del Perú.
+            </p>
+            <div class="hero-actions">
+                <a href="#proyectos" class="btn btn-gold">
+                    <span data-es="Explora los destinos" data-en="Explore destinations">Explora los destinos</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+                </a>
+                <a href="#galeria" class="btn btn-ghost">
+                    <span data-es="Ver galería" data-en="View gallery">Ver galería</span>
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="hero-stat"><strong>5+</strong><span data-es="Destinos únicos" data-en="Unique destinations">Destinos únicos</span></div>
+                <div class="hero-stat"><strong>2</strong><span data-es="Ecosistemas" data-en="Ecosystems">Ecosistemas</span></div>
+                <div class="hero-stat"><strong>4.000</strong><span data-es="Años de historia" data-en="Years of history">Años de historia</span></div>
+            </div>
+        </div>
+        <div class="scroll-hint" aria-hidden="true" data-es="Desliza" data-en="Scroll">Desliza</div>
+    </section>
+
+    <!-- ================= NOSOTROS ================= -->
+    <section id="nosotros" class="section">
+        <div class="container about-grid">
+            <div class="about-copy reveal">
+                <span class="eyebrow" data-es="NOSOTROS" data-en="ABOUT US">NOSOTROS</span>
+                <h2>
+                    <span data-es="Un viaje que conecta" data-en="A journey connecting">Un viaje que conecta</span>
+                    <em data-es="cultura y naturaleza" data-en="culture and nature">cultura y naturaleza</em>
+                </h2>
+                <p data-es="Somos una guía turística independiente creada para mostrar lo mejor de Huánuco: su herencia arqueológica, sus paisajes de selva alta y la calidez de su gente. Cada ruta está pensada para viajeros que buscan experiencias reales, lejos de las multitudes."
+                   data-en="We are an independent travel guide created to showcase the best of Huánuco: its archaeological heritage, high-jungle landscapes and the warmth of its people. Every route is designed for travelers looking for real experiences away from the crowds.">
+                    Somos una guía turística independiente creada para mostrar lo mejor de Huánuco: su herencia arqueológica, sus paisajes de selva alta y la calidez de su gente. Cada ruta está pensada para viajeros que buscan experiencias reales, lejos de las multitudes.
+                </p>
+                <p data-es="Kotosh, Huánuco Pampa, Tingo María y su parque nacional son solo el comienzo de una región que aún sorprende a quien la visita."
+                   data-en="Kotosh, Huánuco Pampa, Tingo María and its national park are just the beginning of a region that still surprises every visitor.">
+                    Kotosh, Huánuco Pampa, Tingo María y su parque nacional son solo el comienzo de una región que aún sorprende a quien la visita.
+                </p>
+                <ul class="about-list">
+                    <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 5 5L20 7"/></svg></span><span data-es="Guías locales con conocimiento real del destino" data-en="Local guides with real destination knowledge">Guías locales con conocimiento real del destino</span></li>
+                    <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 5 5L20 7"/></svg></span><span data-es="Rutas sostenibles, seguras y personalizadas" data-en="Sustainable, safe and personalized routes">Rutas sostenibles, seguras y personalizadas</span></li>
+                    <li><span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m5 12 5 5L20 7"/></svg></span><span data-es="Compromiso con las comunidades de Huánuco" data-en="Commitment to Huánuco's communities">Compromiso con las comunidades de Huánuco</span></li>
+                </ul>
+                <a href="#servicios" class="btn btn-outline">
+                    <span data-es="Conoce nuestros servicios" data-en="See our services">Conoce nuestros servicios</span>
+                </a>
+            </div>
+            <div class="about-media reveal reveal-delay-1">
+                <img class="about-main" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Templo_Blanco_de_Kotosh_amb_l%27edifici_del_Templo_de_las_Manos_darrera03.jpg/960px-Templo_Blanco_de_Kotosh_amb_l%27edifici_del_Templo_de_las_Manos_darrera03.jpg?utm_source=es.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail"
+                     alt="Templo Blanco de Kotosh" data-es-alt="Templo Blanco de Kotosh" data-en-alt="White Temple of Kotosh"
+                     data-fallback="https://images.unsplash.com/photo-1528127269322-539801943592?w=1000&amp;q=80&amp;auto=format&amp;fit=crop">
+                <img class="about-small" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Font_del_Parc_de_San_Sebasti%C3%A1n_amb_l%27esgl%C3%A9sia_de_San_Sebasti%C3%A1n_darrera_a_Hu%C3%A1nuco.jpg/960px-Font_del_Parc_de_San_Sebasti%C3%A1n_amb_l%27esgl%C3%A9sia_de_San_Sebasti%C3%A1n_darrera_a_Hu%C3%A1nuco.jpg?utm_source=es.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail"
+                     alt="Parque San Sebastián en Huánuco" data-es-alt="Parque San Sebastián en Huánuco" data-en-alt="San Sebastián Park in Huánuco"
+                     data-fallback="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&amp;q=80&amp;auto=format&amp;fit=crop">
+                <div class="about-badge">
+                    <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="m16 2 3.7 9.1L29 12l-7 5.6 2.3 9.4L16 22l-8.3 5 2.3-9.4L3 12l9.3-.9L16 2Z"/></svg>
+                    <span data-es="Experiencias hechas en Huánuco" data-en="Experiences made in Huánuco">Experiencias hechas en Huánuco</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SERVICIOS ================= -->
+    <section id="servicios" class="section section-alt">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="eyebrow" data-es="SERVICIOS" data-en="SERVICES">SERVICIOS</span>
+                <h2><span data-es="Todo lo que necesitas para tu" data-en="Everything you need for your">Todo lo que necesitas para tu</span> <em data-es="aventura" data-en="adventure">aventura</em></h2>
+                <p data-es="Diseñamos experiencias a tu medida para que descubras Huánuco con tranquilidad, seguridad y una mirada auténtica."
+                   data-en="We design tailor-made experiences so you can discover Huánuco with peace of mind, safety and an authentic perspective.">
+                    Diseñamos experiencias a tu medida para que descubras Huánuco con tranquilidad, seguridad y una mirada auténtica.
+                </p>
+                <div class="divider" aria-hidden="true"></div>
+            </div>
+            <div class="cards-grid">
+                <article class="service-card reveal">
+                    <span class="service-num" aria-hidden="true">01</span>
+                    <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5 5-2Z"/></svg></span>
+                    <h3 data-es="Tours guiados" data-en="Guided tours">Tours guiados</h3>
+                    <p data-es="Recorre Kotosh y Huánuco Pampa con guías que conocen cada detalle de su historia milenaria."
+                       data-en="Explore Kotosh and Huánuco Pampa with guides who know every detail of their millenary history.">Recorre Kotosh y Huánuco Pampa con guías que conocen cada detalle de su historia milenaria.</p>
+                </article>
+                <article class="service-card reveal reveal-delay-1">
+                    <span class="service-num" aria-hidden="true">02</span>
+                    <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 4c-8 0-14 4-14 11a5 5 0 0 0 5 5c7 0 9-8 9-16Z"/><path d="M4 20c3-6 7-9 12-11"/></svg></span>
+                    <h3 data-es="Aventura en la selva" data-en="Jungle adventure">Aventura en la selva</h3>
+                    <p data-es="Caminatas, cascadas y avistamiento de aves en el Parque Nacional Tingo María."
+                       data-en="Hikes, waterfalls and birdwatching in Tingo María National Park.">Caminatas, cascadas y avistamiento de aves en el Parque Nacional Tingo María.</p>
+                </article>
+                <article class="service-card reveal reveal-delay-2">
+                    <span class="service-num" aria-hidden="true">03</span>
+                    <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6M9 10h.01M15 10h.01"/></svg></span>
+                    <h3 data-es="Experiencias culturales" data-en="Cultural experiences">Experiencias culturales</h3>
+                    <p data-es="Gastronomía típica, artesanía y tradiciones compartidas con comunidades locales."
+                       data-en="Typical food, handicrafts and traditions shared with local communities.">Gastronomía típica, artesanía y tradiciones compartidas con comunidades locales.</p>
+                </article>
+                <article class="service-card reveal">
+                    <span class="service-num" aria-hidden="true">04</span>
+                    <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h4l2-3h4l2 3h4v12H4V7Z"/><circle cx="12" cy="13" r="4"/></svg></span>
+                    <h3 data-es="Fotografía y paisaje" data-en="Photography & landscapes">Fotografía y paisaje</h3>
+                    <p data-es="Captura la silueta de la Bella Durmiente y los atardeceres sobre el río Huallaga."
+                       data-en="Capture the Sleeping Beauty silhouette and sunsets over the Huallaga River.">Captura la silueta de la Bella Durmiente y los atardeceres sobre el río Huallaga.</p>
+                </article>
+                <article class="service-card reveal reveal-delay-1">
+                    <span class="service-num" aria-hidden="true">05</span>
+                    <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 20h18M5 20V9l7-5 7 5v11M3 9l9-6 9 6M8 20v-5h8v5"/></svg></span>
+                    <h3 data-es="Hospedaje recomendado" data-en="Recommended stays">Hospedaje recomendado</h3>
+                    <p data-es="Alojamientos seleccionados en Huánuco y Tingo María para cada presupuesto."
+                       data-en="Selected accommodation in Huánuco and Tingo María for every budget.">Alojamientos seleccionados en Huánuco y Tingo María para cada presupuesto.</p>
+                </article>
+                <article class="service-card reveal reveal-delay-2">
+                    <span class="service-num" aria-hidden="true">06</span>
+                    <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4M3 10h18M8 14h3M8 17h7"/></svg></span>
+                    <h3 data-es="Asesoría de viaje" data-en="Travel planning">Asesoría de viaje</h3>
+                    <p data-es="Armamos tu itinerario según tus días, intereses y presupuesto, sin compromiso."
+                       data-en="We put together your itinerary based on your time, interests and budget, with no obligation.">Armamos tu itinerario según tus días, intereses y presupuesto, sin compromiso.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= PROYECTOS ================= -->
+    <section id="proyectos" class="section">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="eyebrow" data-es="PROYECTOS" data-en="PROJECTS">PROYECTOS</span>
+                <h2><span data-es="Proyectos que" data-en="Projects that">Proyectos que</span> <em data-es="dejan huella" data-en="make a difference">dejan huella</em></h2>
+                <p data-es="Iniciativas para descubrir, conservar y compartir el patrimonio natural y cultural de Huánuco."
+                   data-en="Initiatives to discover, conserve and share Huánuco's natural and cultural heritage.">
+                    Iniciativas para descubrir, conservar y compartir el patrimonio natural y cultural de Huánuco.
+                </p>
+                <div class="divider" aria-hidden="true"></div>
+            </div>
+            <div class="project-grid">
+                <article class="project-card reveal">
+                    <div class="project-media">
+                        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Hu%C3%A1nuco_Pampa_Archaeological_site_-_doorway.jpg/960px-Hu%C3%A1nuco_Pampa_Archaeological_site_-_doorway.jpg?utm_source=es.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail"
+                             alt="Sitio arqueológico de Huánuco Pampa" data-es-alt="Sitio arqueológico de Huánuco Pampa" data-en-alt="Archaeological site of Huánuco Pampa"
+                             data-fallback="https://images.unsplash.com/photo-1528127269322-539801943592?w=1000&amp;q=80&amp;auto=format&amp;fit=crop">
+                        <span class="project-tag" data-es="Cultura" data-en="Culture">Cultura</span>
+                    </div>
+                    <div class="project-body">
+                        <h3 data-es="Ruta Arqueológica del Huallaga" data-en="Huallaga Archaeological Route">Ruta Arqueológica del Huallaga</h3>
+                        <p data-es="Un circuito que une Kotosh y Huánuco Pampa para contar la historia de los primeros habitantes y del Tawantinsuyu en la región."
+                           data-en="A circuit linking Kotosh and Huánuco Pampa to tell the story of the region's earliest inhabitants and the Inca Empire.">
+                            Un circuito que une Kotosh y Huánuco Pampa para contar la historia de los primeros habitantes y del Tawantinsuyu en la región.
+                        </p>
+                        <a class="project-link" href="#contacto"><span data-es="Conoce el proyecto" data-en="Explore the project">Conoce el proyecto</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+                    </div>
+                </article>
+                <article class="project-card reveal reveal-delay-1">
+                    <div class="project-media">
+                        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Bella_Durmiente_TM-Peru-1.jpg/960px-Bella_Durmiente_TM-Peru-1.jpg?utm_source=es.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail"
+                             alt="La Bella Durmiente en Tingo María" data-es-alt="La Bella Durmiente en Tingo María" data-en-alt="The Sleeping Beauty in Tingo María"
+                             data-fallback="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1000&amp;q=80&amp;auto=format&amp;fit=crop">
+                        <span class="project-tag" data-es="Naturaleza" data-en="Nature">Naturaleza</span>
+                    </div>
+                    <div class="project-body">
+                        <h3 data-es="Sendero de la Bella Durmiente" data-en="Sleeping Beauty Trail">Sendero de la Bella Durmiente</h3>
+                        <p data-es="Miradores y caminatas de bajo impacto para apreciar la formación montañosa más emblemática de Tingo María."
+                           data-en="Lookouts and low-impact hikes to appreciate Tingo María's most iconic mountain formation.">
+                            Miradores y caminatas de bajo impacto para apreciar la formación montañosa más emblemática de Tingo María.
+                        </p>
+                        <a class="project-link" href="#contacto"><span data-es="Conoce el proyecto" data-en="Explore the project">Conoce el proyecto</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+                    </div>
+                </article>
+                <article class="project-card reveal reveal-delay-2">
+                    <div class="project-media">
+                        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Entrada_a_la_zona_tur%C3%ADstica_de_la_Cueva_de_las_Lechuzas_del_Parque_Nacional_Tingo_Mar%C3%ADa.jpg/960px-Entrada_a_la_zona_tur%C3%ADstica_de_la_Cueva_de_las_Lechuzas_del_Parque_Nacional_Tingo_Mar%C3%ADa.jpg?utm_source=es.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail"
+                             alt="Entrada a la Cueva de las Lechuzas" data-es-alt="Entrada a la Cueva de las Lechuzas" data-en-alt="Entrance to the Owl Cave"
+                             data-fallback="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1000&amp;q=80&amp;auto=format&amp;fit=crop">
+                        <span class="project-tag" data-es="Conservación" data-en="Conservation">Conservación</span>
+                    </div>
+                    <div class="project-body">
+                        <h3 data-es="Cueva de las Lechuzas: reserva viva" data-en="Owl Cave: a living reserve">Cueva de las Lechuzas: reserva viva</h3>
+                        <p data-es="Visitas responsables al Parque Nacional Tingo María para proteger su fauna, sus cuevas y su bosque de niebla."
+                           data-en="Responsible visits to Tingo María National Park to protect its wildlife, caves and cloud forest.">
+                            Visitas responsables al Parque Nacional Tingo María para proteger su fauna, sus cuevas y su bosque de niebla.
+                        </p>
+                        <a class="project-link" href="#contacto"><span data-es="Conoce el proyecto" data-en="Explore the project">Conoce el proyecto</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= GALERÍA ================= -->
+    <section id="galeria" class="section section-alt">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="eyebrow" data-es="GALERÍAS DE FOTOS" data-en="PHOTO GALLERY">GALERÍAS DE FOTOS</span>
+                <h2><span data-es="Momentos que merecen" data-en="Moments worth">Momentos que merecen</span> <em data-es="ser vistos" data-en="seeing">ser vistos</em></h2>
+                <p data-es="Haz clic en cualquier foto para ampliarla. Usa las flechas o las teclas ← → para navegar."
+                   data-en="Click any photo to enlarge it. Use the arrows or the ← → keys to navigate.">
+                    Haz clic en cualquier foto para ampliarla. Usa las flechas o las teclas ← → para navegar.
+                </p>
+                <div class="divider" aria-hidden="true"></div>
+            </div>
+            <div class="filters reveal" id="filters">
+                <button type="button" class="filter-btn active" data-filter="all" data-es="Todo" data-en="All">Todo</button>
+                <button type="button" class="filter-btn" data-filter="naturaleza" data-es="Naturaleza" data-en="Nature">Naturaleza</button>
+                <button type="button" class="filter-btn" data-filter="arqueologia" data-es="Arqueología" data-en="Archaeology">Arqueología</button>
+                <button type="button" class="filter-btn" data-filter="ciudad" data-es="Ciudad" data-en="City">Ciudad</button>
+            </div>
+            <div class="gallery-grid" id="gallery">
+                <figure class="gallery-item reveal" data-category="naturaleza">
+                    <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Bella_Durmiente_TM-Peru-1.jpg/960px-Bella_Durmiente_TM-Peru-1.jpg?utm_source=es.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Bella Durmiente de Tingo María" data-es-alt="Bella Durmiente de Tingo María" data-en-alt="Sleeping Beauty of Tingo María" data-fallback="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1000&amp;q=80&amp;auto=format&amp;fit=crop">
+                    <figcaption><span class="g-title" data-es="La Bella Durmiente" data-en="The Sleeping Beauty">La Bella Durmiente</span><span class="g-cat" data-es="Tingo María" data-en="Tingo María">Tingo María</span></figcaption>
+                </figure>
+                <figure class="gallery-item reveal reveal-delay-1" data-category="arqueologia">
+                    <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Templo_Blanco_de_Kotosh_amb_l%27edifici_del_Templo_de_las_Manos_darrera03.jpg/960px-Templo_Blanco_de_Kotosh_amb_l%27edifici_del_Templo_de_las_Manos_darrera03.jpg?utm_source=es.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Templo de las Manos Cruzadas en Kotosh" data-es-alt="Templo de las Manos Cruzadas en Kotosh" data-en-alt="Temple of the Crossed Hands in Kotosh" data-fallback="https://images.unsplash.com/photo-1528127269322-539801943592?w=1000&amp;q=80&amp;auto=format&amp;fit=crop">
+                    <figcaption><span class="g-title" data-es="Templo de las Manos Cruzadas" data-en="Temple of the Crossed Hands">Templo de las Manos Cruzadas</span><span class="g-cat" data-es="Kotosh" data-en="Kotosh">Kotosh</span></figcaption>
+                </figure>
+                <figure class="gallery-item reveal reveal-delay-2" data-category="arqueologia">
+                    <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Hu%C3%A1nuco_Pampa_Archaeological_site_-_doorway.jpg/960px-Hu%C3%A1nuco_Pampa_Archaeological_site_-_doorway.jpg?utm_source=es.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Huánuco Pampa" data-es-alt="Huánuco Pampa" data-en-alt="Huánuco Pampa" data-fallback="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1000&amp;q=80&amp;auto=format&amp;fit=crop">
+                    <figcaption><span class="g-title" data-es="Huánuco Pampa" data-en="Huánuco Pampa">Huánuco Pampa</span><span class="g-cat" data-es="Patrimonio incaico" data-en="Inca heritage">Patrimonio incaico</span></figcaption>
+                </figure>
+                <figure class="gallery-item reveal" data-category="naturaleza">
+                    <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Entrada_a_la_zona_tur%C3%ADstica_de_la_Cueva_de_las_Lechuzas_del_Parque_Nacional_Tingo_Mar%C3%ADa.jpg/960px-Entrada_a_la_zona_tur%C3%ADstica_de_la_Cueva_de_las_Lechuzas_del_Parque_Nacional_Tingo_Mar%C3%ADa.jpg?utm_source=es.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Cueva de las Lechuzas" data-es-alt="Cueva de las Lechuzas" data-en-alt="Owl Cave" data-fallback="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1000&amp;q=80&amp;auto=format&amp;fit=crop">
+                    <figcaption><span class="g-title" data-es="Cueva de las Lechuzas" data-en="Owl Cave">Cueva de las Lechuzas</span><span class="g-cat" data-es="Parque Nacional" data-en="National Park">Parque Nacional</span></figcaption>
+                </figure>
+                <figure class="gallery-item reveal reveal-delay-1" data-category="ciudad">
+                    <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Font_del_Parc_de_San_Sebasti%C3%A1n_amb_l%27esgl%C3%A9sia_de_San_Sebasti%C3%A1n_darrera_a_Hu%C3%A1nuco.jpg/960px-Font_del_Parc_de_San_Sebasti%C3%A1n_amb_l%27esgl%C3%A9sia_de_San_Sebasti%C3%A1n_darrera_a_Hu%C3%A1nuco.jpg?utm_source=es.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail" alt="Parque San Sebastián en Huánuco" data-es-alt="Parque San Sebastián en Huánuco" data-en-alt="San Sebastián Park in Huánuco" data-fallback="https://images.unsplash.com/photo-1528127269322-539801943592?w=1000&amp;q=80&amp;auto=format&amp;fit=crop">
+                    <figcaption><span class="g-title" data-es="Parque San Sebastián" data-en="San Sebastián Park">Parque San Sebastián</span><span class="g-cat" data-es="Ciudad de Huánuco" data-en="Huánuco City">Ciudad de Huánuco</span></figcaption>
+                </figure>
+                <figure class="gallery-item reveal reveal-delay-2" data-category="naturaleza">
+                    <img src="https://images.unsplash.com/photo-1433086966358-54859d0ed716?w=1000&amp;q=80&amp;auto=format&amp;fit=crop" alt="Cascada en la selva" data-es-alt="Cascada en la selva" data-en-alt="Waterfall in the jungle">
+                    <figcaption><span class="g-title" data-es="Cascadas del Huallaga" data-en="Huallaga waterfalls">Cascadas del Huallaga</span><span class="g-cat" data-es="Naturaleza" data-en="Nature">Naturaleza</span></figcaption>
+                </figure>
+                <figure class="gallery-item reveal" data-category="naturaleza">
+                    <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1000&amp;q=80&amp;auto=format&amp;fit=crop" alt="Bosque de niebla" data-es-alt="Bosque de niebla" data-en-alt="Cloud forest">
+                    <figcaption><span class="g-title" data-es="Bosque de niebla" data-en="Cloud forest">Bosque de niebla</span><span class="g-cat" data-es="Selva alta" data-en="High jungle">Selva alta</span></figcaption>
+                </figure>
+                <figure class="gallery-item reveal reveal-delay-1" data-category="naturaleza">
+                    <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1000&amp;q=80&amp;auto=format&amp;fit=crop" alt="Paisaje de montaña y lago" data-es-alt="Paisaje de montaña y lago" data-en-alt="Mountain and lake landscape">
+                    <figcaption><span class="g-title" data-es="Paisaje andino" data-en="Andean landscape">Paisaje andino</span><span class="g-cat" data-es="Huánuco" data-en="Huánuco">Huánuco</span></figcaption>
+                </figure>
+                <figure class="gallery-item reveal reveal-delay-2" data-category="ciudad">
+                    <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1000&amp;q=80&amp;auto=format&amp;fit=crop" alt="Atardecer entre montañas" data-es-alt="Atardecer entre montañas" data-en-alt="Sunset among mountains">
+                    <figcaption><span class="g-title" data-es="Atardecer andino" data-en="Andean sunset">Atardecer andino</span><span class="g-cat" data-es="Huánuco" data-en="Huánuco">Huánuco</span></figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CONTACTO ================= -->
+    <section id="contacto" class="section contact">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="eyebrow" data-es="CONTÁCTANOS" data-en="CONTACT US">CONTÁCTANOS</span>
+                <h2><span data-es="Empecemos a planear tu" data-en="Let's start planning your">Empecemos a planear tu</span> <em data-es="viaje" data-en="trip">viaje</em></h2>
+                <p data-es="Cuéntanos qué te gustaría vivir en Huánuco y te responderemos con una propuesta pensada para ti."
+                   data-en="Tell us what you would like to experience in Huánuco and we will reply with a proposal made for you.">
+                    Cuéntanos qué te gustaría vivir en Huánuco y te responderemos con una propuesta pensada para ti.
+                </p>
+                <div class="divider" aria-hidden="true"></div>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info reveal">
+                    <div class="info-card">
+                        <span class="info-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+                        <div><small data-es="DIRECCIÓN" data-en="ADDRESS">DIRECCIÓN</small><p>Plaza de Armas, Huánuco, Perú</p></div>
+                    </div>
+                    <div class="info-card">
+                        <span class="info-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+                        <div><small data-es="CORREO" data-en="EMAIL">CORREO</small><a href="mailto:dianasernageronimo955@gmail.com">dianasernageronimo955@gmail.com</a></div>
+                    </div>
+                    <div class="info-card">
+                        <span class="info-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg></span>
+                        <div><small data-es="TELÉFONO" data-en="PHONE">TELÉFONO</small><a href="tel:923131882">923131882</a></div>
+                    </div>
+                    <div class="info-card">
+                        <span class="info-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+                        <div><small data-es="HORARIO" data-en="HOURS">HORARIO</small><p data-es="Lunes a viernes, 9:00 a. m. – 6:00 p. m." data-en="Monday to Friday, 9:00 a.m. – 6:00 p.m.">Lunes a viernes, 9:00 a. m. – 6:00 p. m.</p></div>
+                    </div>
+                </div>
+                <div class="contact-form-wrap reveal reveal-delay-1">
+                    <h3 data-es="Escríbenos" data-en="Write to us">Escríbenos</h3>
+                    <p data-es="Respondemos en menos de 24 horas. ¡Tu aventura empieza aquí!" data-en="We reply within 24 hours. Your adventure starts here!">Respondemos en menos de 24 horas. ¡Tu aventura empieza aquí!</p>
+                    <form id="contactForm" novalidate>
+                        <div class="form-row">
+                            <div class="field">
+                                <label for="name" data-es="Tu nombre" data-en="Your name">Tu nombre</label>
+                                <input type="text" id="name" name="name" required data-es-placeholder="Ej. María Pérez" data-en-placeholder="e.g. Mary Perez" placeholder="Ej. María Pérez" autocomplete="name">
+                            </div>
+                            <div class="field">
+                                <label for="email" data-es="Tu correo" data-en="Your email">Tu correo</label>
+                                <input type="email" id="email" name="email" required data-es-placeholder="nombre@correo.com" data-en-placeholder="name@example.com" placeholder="nombre@correo.com" autocomplete="email">
+                            </div>
+                        </div>
+                        <div class="field">
+                            <label for="message" data-es="Tu mensaje" data-en="Your message">Tu mensaje</label>
+                            <textarea id="message" name="message" required data-es-placeholder="Cuéntanos qué lugares te gustaría visitar..." data-en-placeholder="Tell us which places you'd like to visit..." placeholder="Cuéntanos qué lugares te gustaría visitar..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-gold">
+                            <span data-es="Enviar mensaje" data-en="Send message">Enviar mensaje</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7Z"/></svg>
+                        </button>
+                        <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a class="logo" href="#inicio">
+                    <span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M2 24 11 9l6 10 3.5-5L30 24H2Z" fill="#e0ac55"/><path d="M2 27h28" stroke="#fff" stroke-width="2" stroke-linecap="round"/><circle cx="24" cy="7" r="3" fill="#f2d9a4"/></svg></span>
+                    <span class="logo-text"><strong>Huánuco</strong><small data-es="EXPLORA PERÚ" data-en="EXPLORE PERU">EXPLORA PERÚ</small></span>
+                </a>
+                <p data-es="Tu guía para descubrir la historia, la naturaleza y la calidez de Huánuco, Perú."
+                   data-en="Your guide to discovering the history, nature and warmth of Huánuco, Peru.">
+                    Tu guía para descubrir la historia, la naturaleza y la calidez de Huánuco, Perú.
+                </p>
+            </div>
+            <div class="footer-col">
+                <h4 data-es="ENLACES" data-en="LINKS">ENLACES</h4>
+                <ul>
+                    <li><a href="#inicio" data-es="Inicio" data-en="Home">Inicio</a></li>
+                    <li><a href="#nosotros" data-es="Nosotros" data-en="About Us">Nosotros</a></li>
+                    <li><a href="#servicios" data-es="Servicios" data-en="Services">Servicios</a></li>
+                    <li><a href="#proyectos" data-es="Proyectos" data-en="Projects">Proyectos</a></li>
+                    <li><a href="#galeria" data-es="Galerías de fotos" data-en="Photo Gallery">Galerías de fotos</a></li>
+                    <li><a href="#contacto" data-es="Contáctanos" data-en="Contact Us">Contáctanos</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 data-es="SÍGUENOS" data-en="FOLLOW US">SÍGUENOS</h4>
+                <ul>
+                    <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+                    <li><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></li>
+                    <li><a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a></li>
+                    <li><a href="mailto:dianasernageronimo955@gmail.com" data-es="Correo electrónico" data-en="Email">Correo electrónico</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span data-es="© 2026 Huánuco Explora. Todos los derechos reservados." data-en="© 2026 Explore Huánuco. All rights reserved.">© 2026 Huánuco Explora. Todos los derechos reservados.</span>
+            <span data-es="Hecho con cariño para Huánuco, Perú" data-en="Made with love for Huánuco, Peru">Hecho con cariño para Huánuco, Perú</span>
+        </div>
+    </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Galería de fotos" hidden>
+    <button type="button" class="lb-close" id="lbClose" data-es-aria="Cerrar galería" data-en-aria="Close gallery" aria-label="Cerrar galería">×</button>
+    <button type="button" class="lb-nav lb-prev" id="lbPrev" data-es-aria="Imagen anterior" data-en-aria="Previous image" aria-label="Imagen anterior">‹</button>
+    <figure class="lb-figure">
+        <img id="lbImg" src="" alt="">
+        <figcaption><span id="lbCaption"></span><span class="lb-counter" id="lbCounter"></span></figcaption>
+    </figure>
+    <button type="button" class="lb-nav lb-next" id="lbNext" data-es-aria="Imagen siguiente" data-en-aria="Next image" aria-label="Imagen siguiente">›</button>
+</div>
+
+<button type="button" class="to-top" id="toTop" data-es-aria="Volver arriba" data-en-aria="Back to top" aria-label="Volver arriba">↑</button>
+
+<script>
+(function () {
+    'use strict';
+
+    var I18N = {
+        es: {
+            title: 'Huánuco Explora | Lugares turísticos de Huánuco, Perú',
+            galleryLabel: 'Galería de fotos',
+            formSuccess: '¡Listo! Tu mensaje está preparado:',
+            formLink: 'abrir en mi correo',
+            formInvalid: 'Revisa los campos marcados.'
+        },
+        en: {
+            title: 'Explore Huánuco | Tourist attractions in Huánuco, Peru',
+            galleryLabel: 'Photo gallery',
+            formSuccess: 'All set! Your message is ready:',
+            formLink: 'open in my email',
+            formInvalid: 'Please check the highlighted fields.'
+        }
+    };
+
+    var lang = 'es';
+    try {
+        var saved = localStorage.getItem('huanuco-lang');
+        if (saved === 'es' || saved === 'en') lang = saved;
+    } catch (e) {}
+
+    var lightbox = document.getElementById('lightbox');
+    var lbImg = document.getElementById('lbImg');
+    var lbCaption = document.getElementById('lbCaption');
+    var lbCounter = document.getElementById('lbCounter');
+    var galleryItems = Array.prototype.slice.call(document.querySelectorAll('.gallery-item'));
+    var currentIndex = 0;
+
+    function setLanguage(next) {
+        lang = next === 'en' ? 'en' : 'es';
+        document.documentElement.lang = lang;
+        document.title = I18N[lang].title;
+
+        document.querySelectorAll('[data-es]').forEach(function (el) {
+            el.textContent = el.dataset[lang];
+        });
+        document.querySelectorAll('[data-es-alt]').forEach(function (el) {
+            el.alt = el.dataset[lang + 'Alt'];
+        });
+        document.querySelectorAll('[data-es-placeholder]').forEach(function (el) {
+            el.placeholder = el.dataset[lang + 'Placeholder'];
+        });
+        document.querySelectorAll('[data-es-aria]').forEach(function (el) {
+            el.setAttribute('aria-label', el.dataset[lang + 'Aria']);
+        });
+        document.querySelectorAll('[data-es-content]').forEach(function (el) {
+            el.setAttribute('content', el.dataset[lang + 'Content']);
+        });
+        document.querySelectorAll('.lang-btn').forEach(function (btn) {
+            var active = btn.dataset.lang === lang;
+            btn.classList.toggle('active', active);
+            btn.setAttribute('aria-pressed', String(active));
+        });
+        lightbox.setAttribute('aria-label', I18N[lang].galleryLabel);
+
+        if (!lightbox.hidden) showLightboxImage(currentIndex);
+
+        var status = document.getElementById('formStatus');
+        if (status.dataset.pending === '1') {
+            status.replaceChildren();
+            var p = document.createElement('p');
+            p.textContent = I18N[lang].formSuccess;
+            var a = document.createElement('a');
+            a.href = status.dataset.mailto || '#';
+            a.textContent = I18N[lang].formLink;
+            status.append(p, a);
+        }
+        try { localStorage.setItem('huanuco-lang', lang); } catch (e) {}
+    }
+
+    document.querySelectorAll('.lang-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () { setLanguage(btn.dataset.lang); });
+    });
+    setLanguage(lang);
+
+    /* ---------- Cabecera y menú móvil ---------- */
+    var header = document.getElementById('header');
+    var nav = document.getElementById('nav');
+    var menuToggle = document.getElementById('menuToggle');
+    var toTop = document.getElementById('toTop');
+
+    function onScroll() {
+        var y = window.scrollY;
+        header.classList.toggle('scrolled', y > 20);
+        toTop.classList.toggle('show', y > 600);
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    menuToggle.addEventListener('click', function () {
+        var open = nav.classList.toggle('open');
+        menuToggle.setAttribute('aria-expanded', String(open));
+    });
+    nav.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () {
+            nav.classList.remove('open');
+            menuToggle.setAttribute('aria-expanded', 'false');
+        });
+    });
+    window.addEventListener('resize', function () {
+        if (window.innerWidth > 900) {
+            nav.classList.remove('open');
+            menuToggle.setAttribute('aria-expanded', 'false');
+        }
+    });
+    toTop.addEventListener('click', function () {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    /* ---------- Enlace activo del menú ---------- */
+    var sectionIds = ['inicio', 'nosotros', 'servicios', 'proyectos', 'galeria', 'contacto'];
+    var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+    if ('IntersectionObserver' in window) {
+        var navObserver = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                if (!entry.isIntersecting) return;
+                navLinks.forEach(function (link) {
+                    link.classList.toggle('active', link.getAttribute('href') === '#' + entry.target.id);
+                });
+            });
+        }, { rootMargin: '-40% 0px -55% 0px' });
+        sectionIds.forEach(function (id) {
+            var s = document.getElementById(id);
+            if (s) navObserver.observe(s);
+        });
+    }
+
+    /* ---------- Animación de entrada ---------- */
+    var reveals = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+        var revealObserver = new IntersectionObserver(function (entries, obs) {
+            entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                    obs.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.12 });
+        reveals.forEach(function (el) { revealObserver.observe(el); });
+    } else {
+        reveals.forEach(function (el) { el.classList.add('is-visible'); });
+    }
+
+    /* ---------- Filtros de galería ---------- */
+    var filterBtns = document.querySelectorAll('.filter-btn');
+    filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+            filterBtns.forEach(function (b) { b.classList.remove('active'); });
+            btn.classList.add('active');
+            var filter = btn.dataset.filter;
+            galleryItems.forEach(function (item) {
+                item.hidden = filter !== 'all' && item.dataset.category !== filter;
+            });
+        });
+    });
+
+    /* ---------- Lightbox ---------- */
+    function visibleItems() {
+        return galleryItems.filter(function (item) { return !item.hidden; });
+    }
+    function showLightboxImage(index) {
+        var items = visibleItems();
+        if (!items.length) return;
+        currentIndex = (index + items.length) % items.length;
+        var figure = items[currentIndex];
+        var img = figure.querySelector('img');
+        lbImg.src = img.src;
+        lbImg.alt = img.alt;
+        lbCaption.textContent = figure.querySelector('.g-title').textContent;
+        lbCounter.textContent = (currentIndex + 1) + ' / ' + items.length;
+    }
+    function openLightbox(index) {
+        lightbox.hidden = false;
+        document.body.style.overflow = 'hidden';
+        showLightboxImage(index);
+        document.getElementById('lbClose').focus();
+    }
+    function closeLightbox() {
+        lightbox.hidden = true;
+        document.body.style.overflow = '';
+        lbImg.src = '';
+    }
+    galleryItems.forEach(function (item) {
+        item.tabIndex = 0;
+        item.setAttribute('role', 'button');
+        var open = function () { openLightbox(visibleItems().indexOf(item)); };
+        item.addEventListener('click', open);
+        item.addEventListener('keydown', function (e) {
+            if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); }
+        });
+    });
+    document.getElementById('lbClose').addEventListener('click', closeLightbox);
+    document.getElementById('lbPrev').addEventListener('click', function () { showLightboxImage(currentIndex - 1); });
+    document.getElementById('lbNext').addEventListener('click', function () { showLightboxImage(currentIndex + 1); });
+    lightbox.addEventListener('click', function (e) { if (e.target === lightbox) closeLightbox(); });
+    document.addEventListener('keydown', function (e) {
+        if (lightbox.hidden) return;
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowLeft') showLightboxImage(currentIndex - 1);
+        if (e.key === 'ArrowRight') showLightboxImage(currentIndex + 1);
+    });
+
+    /* ---------- Formulario de contacto ---------- */
+    var form = document.getElementById('contactForm');
+    var status = document.getElementById('formStatus');
+    form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (!form.checkValidity()) {
+            status.textContent = I18N[lang].formInvalid;
+            form.reportValidity();
+            return;
+        }
+        var name = document.getElementById('name').value.trim();
+        var email = document.getElementById('email').value.trim();
+        var message = document.getElementById('message').value.trim();
+        var subject = lang === 'en' ? 'Travel inquiry from ' + name : 'Consulta turística de ' + name;
+        var body = 'Nombre / Name: ' + name + '\nCorreo / Email: ' + email + '\n\n' + message;
+        status.dataset.mailto = 'mailto:dianasernageronimo955@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+        status.dataset.pending = '1';
+        status.replaceChildren();
+        var p = document.createElement('p');
+        p.textContent = I18N[lang].formSuccess;
+        var a = document.createElement('a');
+        a.href = status.dataset.mailto;
+        a.textContent = I18N[lang].formLink;
+        status.append(p, a);
+        form.reset();
+    });
+
+    /* ---------- Respaldo de imágenes ---------- */
+    document.querySelectorAll('img[data-fallback]').forEach(function (img) {
+        img.addEventListener('error', function () {
+            if (img.dataset.failed) return;
+            img.dataset.failed = '1';
+            img.src = img.dataset.fallback;
+        });
+    });
+})();
+</script>
+</body>
+</html>
